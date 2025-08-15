@@ -24,6 +24,18 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>com.lxz</groupId>
+                <artifactId>lxz-common</artifactId>
+                <version>0.0.1-SNAPSHOT</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.lxz</groupId>
+                <artifactId>lxz-autoconfigure</artifactId>
+                <version>0.0.1-SNAPSHOT</version>
+            </dependency>
+
             <!-- springboot3 mybatis plus 启动器 -->
             <dependency>
                 <groupId>com.baomidou</groupId>
